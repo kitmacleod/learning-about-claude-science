@@ -5,15 +5,13 @@ description: "Comparing Claude and Claude Science on water, land and climate exa
 
 ## Summary
 
-**What was done.** Claude and Claude Science were each given the same three examples, using the same model (Claude Opus 5.6). The examples were a review of user needs for digital tools, the future climate and water resources of East Anglia, and a comparison of UK gridded rainfall datasets. The two answers to each example were then compared for evidence, accuracy, stated limits and usefulness.
+**What was done.** On 26 December 2026, Claude and Claude Science were each given the same three examples, using the same model (Claude Opus 5.6). The examples were a review of user needs for digital tools, the future climate and water resources of East Anglia, and a comparison of UK gridded rainfall datasets. The two answers to each example were then compared for evidence, accuracy, stated limits and usefulness.
 
 **What was found.** Claude Science gave the more dependable answer in all three examples, but the gain came from its method, not from a cleverer model. It found stronger UK evidence, marked papers it had not read in full, and stated limits more clearly. Plain Claude was shorter and good enough for a first look.
 
 **How far to trust this.** This is an illustration, not a fair trial. Both sets of answers came from one conversation, and Claude judged its own work. See [how the comparison was run](method.qmd).
 
-::: {.callout-warning title="Not yet checked by a specialist"}
-Claude wrote the answers on this site. Check any number against its source before you use it.
-:::
+**Who wrote this.** Kit Macleod and Claude are writing this site together. Claude does the searches and the first drafts. Kit chooses the examples and reviews the content within his expertise.
 
 ## The examples
 

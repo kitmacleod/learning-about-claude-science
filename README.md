@@ -18,7 +18,7 @@ To build it, install Quarto and run `quarto render`. The site is written to `doc
 
 To add an example, create a page like `user-needs.qmd`, then add it to `render` and to the Examples section of the sidebar in `_quarto.yml`, and to the table in `index.qmd`.
 
-The answers are AI-generated and need expert checking before use.
+Kit Macleod and Claude are writing this together. Claude does the searches and first drafts, and Kit reviews the content within his expertise.
 
 ## Licence
 

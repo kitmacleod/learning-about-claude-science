@@ -40,6 +40,6 @@ website:
     right: "Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code: MIT."
 format:
   html:
-    theme: default
+    theme: [default, theme.scss]
     toc: true
     toc-depth: 2
