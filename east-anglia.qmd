@@ -1,6 +1,11 @@
 ---
 title: "Future climate and water resources of East Anglia"
 description: "Projected river flows, groundwater and water supply needs"
+description-meta: "Projected river flows, groundwater and water supply needs for East Anglia: answers from Claude and Claude Science compared."
+open-graph:
+  description: "Projected river flows, groundwater and water supply needs for East Anglia: answers from Claude and Claude Science compared."
+twitter-card:
+  description: "Projected river flows, groundwater and water supply needs for East Anglia: answers from Claude and Claude Science compared."
 ---
 
 ## How the answers compare

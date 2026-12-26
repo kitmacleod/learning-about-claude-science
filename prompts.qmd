@@ -1,6 +1,11 @@
 ---
 title: "Prompts and scoring sheet"
 description: "Repeat the comparison in separate chats"
+description-meta: "Prompts and a scoring sheet for repeating the Claude and Claude Science comparison fairly in separate chats."
+open-graph:
+  description: "Prompts and a scoring sheet for repeating the Claude and Claude Science comparison fairly in separate chats."
+twitter-card:
+  description: "Prompts and a scoring sheet for repeating the Claude and Claude Science comparison fairly in separate chats."
 ---
 
 ## Prompts for a fair rerun

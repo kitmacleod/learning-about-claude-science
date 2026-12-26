@@ -1,6 +1,11 @@
 ---
 title: "User needs for digital tools"
 description: "What people need from digital tools for water, land and climate"
+description-meta: "What people need from digital tools for water, land and climate: answers from Claude and Claude Science compared side by side."
+open-graph:
+  description: "What people need from digital tools for water, land and climate: answers from Claude and Claude Science compared side by side."
+twitter-card:
+  description: "What people need from digital tools for water, land and climate: answers from Claude and Claude Science compared side by side."
 ---
 
 ## How the answers compare

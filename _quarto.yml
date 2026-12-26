@@ -8,6 +8,15 @@ website:
   title: "Learning about Claude Science"
   site-url: https://kitmacleod.github.io/learning-about-claude-science/docs/
   repo-url: https://github.com/kitmacleod/learning-about-claude-science
+  description: "A practical guide to Claude Science, with worked examples on water, land and climate."
+  open-graph:
+    site-name: Learning about Claude Science
+    locale: en_GB
+    image: images/social-card.png
+    image-alt: "Learning about Claude Science: a practical guide, with worked examples on water, land and climate"
+  twitter-card:
+    card-style: summary_large_image
+    image: images/social-card.png
   search: true
   page-navigation: true
   sidebar:
@@ -41,9 +50,13 @@ website:
             href: prompts.qmd
   page-footer:
     left: "Kit Macleod, 2026"
+    center: "Visits are counted with [GoatCounter](https://www.goatcounter.com/help/privacy), without cookies."
     right: "Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code: MIT."
 format:
   html:
     theme: [default, theme.scss]
+    canonical-url: true
+    include-in-header: includes/head.html
+    include-after-body: includes/analytics.html
     toc: true
     toc-depth: 2

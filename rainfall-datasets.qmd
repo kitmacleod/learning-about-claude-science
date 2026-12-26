@@ -1,6 +1,11 @@
 ---
 title: "UK gridded precipitation datasets"
 description: "Which rainfall dataset suits which purpose"
+description-meta: "HadUK-Grid, CEH-GEAR, CEH-GEAR1hr and GRaD-GB compared: which UK gridded rainfall dataset suits which purpose, and the main cautions."
+open-graph:
+  description: "HadUK-Grid, CEH-GEAR, CEH-GEAR1hr and GRaD-GB compared: which UK gridded rainfall dataset suits which purpose, and the main cautions."
+twitter-card:
+  description: "HadUK-Grid, CEH-GEAR, CEH-GEAR1hr and GRaD-GB compared: which UK gridded rainfall dataset suits which purpose, and the main cautions."
 ---
 
 ## How the answers compare

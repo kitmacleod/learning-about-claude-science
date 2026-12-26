@@ -1,6 +1,11 @@
 ---
 title: "How the comparison was run"
 description: "Method, limits and reference checks"
+description-meta: "How the Claude and Claude Science comparison was run, its limits, and how the references were checked."
+open-graph:
+  description: "How the Claude and Claude Science comparison was run, its limits, and how the references were checked."
+twitter-card:
+  description: "How the Claude and Claude Science comparison was run, its limits, and how the references were checked."
 ---
 
 ## Method and limits

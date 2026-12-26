@@ -1,6 +1,11 @@
 ---
 title: "Using Claude Science"
 description: "How to get started and get good results"
+description-meta: "How to turn on Claude Science, write a good request and check the results, with example prompts for literature reviews and data analysis."
+open-graph:
+  description: "How to turn on Claude Science, write a good request and check the results, with example prompts for literature reviews and data analysis."
+twitter-card:
+  description: "How to turn on Claude Science, write a good request and check the results, with example prompts for literature reviews and data analysis."
 ---
 
 ## Summary

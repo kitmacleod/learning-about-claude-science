@@ -1,6 +1,11 @@
 ---
 title: "Learning about Claude Science"
 description: "Comparing Claude and Claude Science on water, land and climate examples"
+description-meta: "What Claude Science offers over plain Claude, tested on three examples: user needs for digital tools, East Anglia's water future and UK rainfall datasets."
+open-graph:
+  description: "What Claude Science offers over plain Claude, tested on three examples: user needs for digital tools, East Anglia's water future and UK rainfall datasets."
+twitter-card:
+  description: "What Claude Science offers over plain Claude, tested on three examples: user needs for digital tools, East Anglia's water future and UK rainfall datasets."
 ---
 
 ## Summary

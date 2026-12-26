@@ -1,6 +1,11 @@
 ---
 title: "Related plugins and skills"
 description: "Other places to find research abilities for Claude, and what to check first"
+description-meta: "Plugins and skills with similar abilities to Claude Science, including geospatial and hydrology tools, and what to check before installing."
+open-graph:
+  description: "Plugins and skills with similar abilities to Claude Science, including geospatial and hydrology tools, and what to check before installing."
+twitter-card:
+  description: "Plugins and skills with similar abilities to Claude Science, including geospatial and hydrology tools, and what to check before installing."
 ---
 
 ## Summary
