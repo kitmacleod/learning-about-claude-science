@@ -2,12 +2,12 @@
 
 Read it online: https://kitmacleod.github.io/learning-about-claude-science/
 
-## First study: Claude and Claude Science compared on three water and climate tasks
+## Claude and Claude Science compared on three examples
 
 A small, unblinded comparison run on 26 December 2026 with Claude Opus 5.6.
 
-- `index.qmd`: the home page, with the main findings
-- `user-needs.qmd`, `east-anglia.qmd`, `rainfall-datasets.qmd`: one page for each task, with both answers
+- `index.qmd`: the home page, with a summary, the findings and a short introduction to Claude Science
+- `user-needs.qmd`, `east-anglia.qmd`, `rainfall-datasets.qmd`: one page for each example, with both answers
 - `method.qmd`: how the comparison was run, its limits and the reference checks
 - `plain/`: answers written with ordinary web search, saved before any plugin instructions were opened (`FROZEN.txt` holds their checksums)
 - `science/`: answers written with the Claude Science literature review method
@@ -15,6 +15,8 @@ A small, unblinded comparison run on 26 December 2026 with Claude Opus 5.6.
 - `checks/`: result of the DOI check
 
 To build it, install Quarto and run `quarto render`. The site is written to `docs/`, which GitHub Pages serves. `front-page.html` sends visitors there.
+
+To add an example, create a page like `user-needs.qmd`, then add it to `render` and to the Examples section of the sidebar in `_quarto.yml`, and to the table in `index.qmd`.
 
 The answers are AI-generated and need expert checking before use.
 

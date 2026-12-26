@@ -10,24 +10,31 @@ website:
   repo-url: https://github.com/kitmacleod/learning-about-claude-science
   search: true
   page-navigation: true
-  navbar:
-    left:
-      - text: Home
-        href: index.qmd
-      - text: User needs
-        href: user-needs.qmd
-      - text: East Anglia
-        href: east-anglia.qmd
-      - text: Rainfall datasets
-        href: rainfall-datasets.qmd
-      - text: Method
-        href: method.qmd
-      - text: Prompts
-        href: prompts.qmd
+  sidebar:
+    style: docked
+    search: true
+    collapse-level: 2
     tools:
       - icon: github
         href: https://github.com/kitmacleod/learning-about-claude-science
-        aria-label: GitHub repository
+        text: GitHub repository
+    contents:
+      - text: Home
+        href: index.qmd
+      - section: Examples
+        contents:
+          - text: User needs for digital tools
+            href: user-needs.qmd
+          - text: Future climate and water resources of East Anglia
+            href: east-anglia.qmd
+          - text: UK gridded precipitation datasets
+            href: rainfall-datasets.qmd
+      - section: About the comparison
+        contents:
+          - text: How the comparison was run
+            href: method.qmd
+          - text: Prompts and scoring sheet
+            href: prompts.qmd
   page-footer:
     left: "Kit Macleod, 2026"
     right: "Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code: MIT."

@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Comparing Claude and Claude Science on water, land and climate tasks">
+<meta name="description" content="Comparing Claude and Claude Science on water, land and climate examples">
 
 <title>Learning about Claude Science</title>
 <style>
@@ -37,6 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./user-needs.html" rel="next">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -47,13 +48,13 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-99064ef570d58246748ddb98f0f182a8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-51ed4ad4c97028eb213c7d79e138c721.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
+  "location": "sidebar",
   "copy-button": false,
   "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
+  "panel-placement": "start",
+  "type": "textbox",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
@@ -79,65 +80,108 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-sidebar docked quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Learning about Claude Science</span>
-    </a>
-  </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./user-needs.html"> 
-<span class="menu-text">User needs</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./east-anglia.html"> 
-<span class="menu-text">East Anglia</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./rainfall-datasets.html"> 
-<span class="menu-text">Rainfall datasets</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./method.html"> 
-<span class="menu-text">Method</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./prompts.html"> 
-<span class="menu-text">Prompts</span></a>
-  </li>  
-</ul>
-          </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools">
-    <a href="https://github.com/kitmacleod/learning-about-claude-science" title="" class="quarto-navigation-tool px-1" aria-label="GitHub repository"><i class="bi bi-github"></i></a>
-</div>
-            <div id="quarto-search" class="" title="Search"></div>
-      </div> <!-- /container-fluid -->
-    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Home</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Learning about Claude Science</a> 
+        <div class="sidebar-tools-main">
+    <a href="https://github.com/kitmacleod/learning-about-claude-science" title="GitHub repository" class="quarto-navigation-tool px-1" aria-label="GitHub repository"><i class="bi bi-github"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Examples</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./user-needs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">User needs for digital tools</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./east-anglia.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Future climate and water resources of East Anglia</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./rainfall-datasets.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">UK gridded precipitation datasets</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">About the comparison</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./method.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">How the comparison was run</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./prompts.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Prompts and scoring sheet</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#first-study-claude-and-claude-science-compared" id="toc-first-study-claude-and-claude-science-compared" class="nav-link active" data-scroll-target="#first-study-claude-and-claude-science-compared">First study: Claude and Claude Science compared</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link active" data-scroll-target="#summary">Summary</a></li>
+  <li><a href="#the-examples" id="toc-the-examples" class="nav-link" data-scroll-target="#the-examples">The examples</a></li>
+  <li><a href="#about-claude-science" id="toc-about-claude-science" class="nav-link" data-scroll-target="#about-claude-science">About Claude Science</a></li>
   <li><a href="#when-to-use-which" id="toc-when-to-use-which" class="nav-link" data-scroll-target="#when-to-use-which">When to use which</a></li>
   </ul>
 </nav>
@@ -152,7 +196,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Comparing Claude and Claude Science on water, land and climate tasks
+    Comparing Claude and Claude Science on water, land and climate examples
   </div>
 </div>
 
@@ -169,7 +213,11 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Claude Science is a plugin that adds research methods and tools to Claude. This site records what it does well, and where plain Claude is enough, for work on water, land and climate.</p>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p><strong>What was done.</strong> Claude and Claude Science were each given the same three examples, using the same model (Claude Opus 5.6). The examples were a review of user needs for digital tools, the future climate and water resources of East Anglia, and a comparison of UK gridded rainfall datasets. The two answers to each example were then compared for evidence, accuracy, stated limits and usefulness.</p>
+<p><strong>What was found.</strong> Claude Science gave the more dependable answer in all three examples, but the gain came from its method, not from a cleverer model. It found stronger UK evidence, marked papers it had not read in full, and stated limits more clearly. Plain Claude was shorter and good enough for a first look.</p>
+<p><strong>How far to trust this.</strong> This is an illustration, not a fair trial. Both sets of answers came from one conversation, and Claude judged its own work. See <a href="./method.html">how the comparison was run</a>.</p>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -183,13 +231,13 @@ ul.task-list li input[type="checkbox"] {
 <p>Claude wrote the answers on this site. Check any number against its source before you use it.</p>
 </div>
 </div>
-<section id="first-study-claude-and-claude-science-compared" class="level2">
-<h2 class="anchored" data-anchor-id="first-study-claude-and-claude-science-compared">First study: Claude and Claude Science compared</h2>
-<p><strong>Claude Science gave the more dependable answer on all three tasks, but the gain came from its method, not from a cleverer model.</strong> It found stronger UK evidence, marked papers it had not read in full, and stated limits more clearly. Plain Claude was shorter and good enough for a first look.</p>
+</section>
+<section id="the-examples" class="level2">
+<h2 class="anchored" data-anchor-id="the-examples">The examples</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
-<th>Task</th>
+<th>Example</th>
 <th>Better answer</th>
 <th>What made the difference</th>
 </tr>
@@ -201,19 +249,29 @@ ul.task-list li input[type="checkbox"] {
 <td>It added the main UK uptake study and identified the gap on policy and commercial users. Plain Claude covered more types of user.</td>
 </tr>
 <tr class="even">
-<td><a href="./east-anglia.html">Climate and water in East Anglia</a></td>
+<td><a href="./east-anglia.html">Future climate and water resources of East Anglia</a></td>
 <td>Claude Science, clearly</td>
 <td>It added river flow and groundwater projections with model ranges, and showed that published planning figures do not add up.</td>
 </tr>
 <tr class="odd">
-<td><a href="./rainfall-datasets.html">UK gridded rainfall datasets</a></td>
+<td><a href="./rainfall-datasets.html">UK gridded precipitation datasets</a></td>
 <td>Claude Science, clearly</td>
 <td>It reported measured differences between products and gave a second dataset for each main use.</td>
 </tr>
 </tbody>
 </table>
 <p>Neither method gave a verified regional rainfall projection for East Anglia, and neither analysed any data.</p>
-<p><strong>This is an illustration, not a fair trial.</strong> Both sets of answers came from one conversation, and Claude judged its own work. See <a href="./method.html">how it was run</a>.</p>
+</section>
+<section id="about-claude-science" class="level2">
+<h2 class="anchored" data-anchor-id="about-claude-science">About Claude Science</h2>
+<p>Claude Science is a set of plugins that add research tools to Claude. The main plugin suits any field: it runs code on your data, finds and checks papers, makes figures and reads long PDFs. You can also see the code behind a result. Separate life sciences plugins cover biology, chemistry and clinical research. None of the plugins is specific to water, land use or climate. Claude Science is in beta and needs a paid Claude plan. Like Claude, it can make mistakes.</p>
+<p>Further information, as of 26 December 2026:</p>
+<ul>
+<li><a href="https://claude.com/docs/claude-science-in-claude/overview">Overview and who can use it</a></li>
+<li><a href="https://claude.com/docs/claude-science-in-claude/get-started">Get started</a></li>
+<li><a href="https://claude.com/docs/claude-science-in-claude/connectors-and-skills">What each plugin covers</a></li>
+<li><a href="https://claude.com/docs/claude-science-in-claude/your-own-compute">Use your own computer, server or cluster</a></li>
+</ul>
 </section>
 <section id="when-to-use-which" class="level2">
 <h2 class="anchored" data-anchor-id="when-to-use-which">When to use which</h2>
@@ -700,6 +758,15 @@ ul.task-list li input[type="checkbox"] {
   <script type="application/javascript">
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./user-needs.html" class="pagination-link" aria-label="User needs for digital tools">
+        <span class="nav-page-text">User needs for digital tools</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">

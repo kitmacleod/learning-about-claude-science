@@ -1,27 +1,40 @@
 ---
 title: "Learning about Claude Science"
-description: "Comparing Claude and Claude Science on water, land and climate tasks"
+description: "Comparing Claude and Claude Science on water, land and climate examples"
 ---
 
-Claude Science is a plugin that adds research methods and tools to Claude. This site records what it does well, and where plain Claude is enough, for work on water, land and climate.
+## Summary
+
+**What was done.** Claude and Claude Science were each given the same three examples, using the same model (Claude Opus 5.6). The examples were a review of user needs for digital tools, the future climate and water resources of East Anglia, and a comparison of UK gridded rainfall datasets. The two answers to each example were then compared for evidence, accuracy, stated limits and usefulness.
+
+**What was found.** Claude Science gave the more dependable answer in all three examples, but the gain came from its method, not from a cleverer model. It found stronger UK evidence, marked papers it had not read in full, and stated limits more clearly. Plain Claude was shorter and good enough for a first look.
+
+**How far to trust this.** This is an illustration, not a fair trial. Both sets of answers came from one conversation, and Claude judged its own work. See [how the comparison was run](method.qmd).
 
 ::: {.callout-warning title="Not yet checked by a specialist"}
 Claude wrote the answers on this site. Check any number against its source before you use it.
 :::
 
-## First study: Claude and Claude Science compared
+## The examples
 
-**Claude Science gave the more dependable answer on all three tasks, but the gain came from its method, not from a cleverer model.** It found stronger UK evidence, marked papers it had not read in full, and stated limits more clearly. Plain Claude was shorter and good enough for a first look.
-
-| Task | Better answer | What made the difference |
+| Example | Better answer | What made the difference |
 |---|---|---|
 | [User needs for digital tools](user-needs.qmd) | Claude Science, narrowly | It added the main UK uptake study and identified the gap on policy and commercial users. Plain Claude covered more types of user. |
-| [Climate and water in East Anglia](east-anglia.qmd) | Claude Science, clearly | It added river flow and groundwater projections with model ranges, and showed that published planning figures do not add up. |
-| [UK gridded rainfall datasets](rainfall-datasets.qmd) | Claude Science, clearly | It reported measured differences between products and gave a second dataset for each main use. |
+| [Future climate and water resources of East Anglia](east-anglia.qmd) | Claude Science, clearly | It added river flow and groundwater projections with model ranges, and showed that published planning figures do not add up. |
+| [UK gridded precipitation datasets](rainfall-datasets.qmd) | Claude Science, clearly | It reported measured differences between products and gave a second dataset for each main use. |
 
 Neither method gave a verified regional rainfall projection for East Anglia, and neither analysed any data.
 
-**This is an illustration, not a fair trial.** Both sets of answers came from one conversation, and Claude judged its own work. See [how it was run](method.qmd).
+## About Claude Science
+
+Claude Science is a set of plugins that add research tools to Claude. The main plugin suits any field: it runs code on your data, finds and checks papers, makes figures and reads long PDFs. You can also see the code behind a result. Separate life sciences plugins cover biology, chemistry and clinical research. None of the plugins is specific to water, land use or climate. Claude Science is in beta and needs a paid Claude plan. Like Claude, it can make mistakes.
+
+Further information, as of 26 December 2026:
+
+- [Overview and who can use it](https://claude.com/docs/claude-science-in-claude/overview)
+- [Get started](https://claude.com/docs/claude-science-in-claude/get-started)
+- [What each plugin covers](https://claude.com/docs/claude-science-in-claude/connectors-and-skills)
+- [Use your own computer, server or cluster](https://claude.com/docs/claude-science-in-claude/your-own-compute)
 
 ## When to use which
 
