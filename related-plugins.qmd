@@ -1,0 +1,53 @@
+---
+title: "Related plugins and skills"
+description: "Other places to find research abilities for Claude, and what to check first"
+---
+
+## Summary
+
+Claude Science is one of several ways to give Claude research skills. The closest open alternative found is Scientific Agent Skills, which is broader and includes geospatial skills. Other plugins focus on literature reviews, geospatial methods or hydrology. No plugin found here is built for UK water data.
+
+This page is a starting point, based on what each project said about itself on 26 December 2026. None of these plugins was installed or tested, so a listing here is not a recommendation.
+
+## Plugins, skills and MCP servers
+
+- **A skill** is a folder of written instructions, sometimes with scripts, that Claude loads when a task calls for it.
+- **An MCP server** connects Claude to an outside tool or data source, such as a river flow database.
+- **A plugin** is a package that can hold several skills, MCP servers, commands and agents.
+
+Many skills follow an open standard called [Agent Skills](https://agentskills.io/), so they can also work with other AI tools.
+
+## Where to find them
+
+| Place | What it is | What to know |
+|---|---|---|
+| [skills.sh](https://skills.sh/) | A large public directory made by Vercel. It lists skills from many publishers, including Anthropic. | It has a banner about malicious skills that were listed there, and a section for security audits. |
+| [Anthropic's skills repository](https://github.com/anthropics/skills) | Anthropic's own example skills, including Word, PDF, PowerPoint and Excel. | Anthropic says they are for demonstration and education, and should be tested before critical use. |
+| [Claude plugin directory](https://claude.ai/plugins) | Plugins from Anthropic and others that can be added to Claude. | Being listed is not a guarantee. Check who publishes each plugin. |
+| [Anthropic's plugin repository](https://github.com/anthropics/claude-plugins-official) | Anthropic's own plugins for Claude Code. | Anthropic warns people to trust a plugin before they install it. |
+
+## Plugins with similar abilities
+
+| Name | Closest to Claude Science for | What it offers | Limits to know |
+|---|---|---|---|
+| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) (K-Dense) | Broad research work | More than 170 skills, including literature search, data analysis, figures, geospatial science and remote sensing. MIT licence. | Skills can run code and change files. The project advises installing only what you need. |
+| [Academic Research Skills](https://github.com/Imbad0202/academic-research-skills) | Literature reviews and papers | Research, writing, simulated peer review, citation checks and screening for systematic reviews. | The licence (CC BY-NC 4.0) does not allow commercial use. Its review panel is not calibrated. |
+| [Co-Researcher](https://github.com/poemswe/co-researcher) | Literature reviews | 15 skills, including systematic review, peer review and quantitative analysis, with searches of OpenAlex, arXiv and Europe PMC. MIT licence. | A smaller project. |
+| [GeoAI Skills](https://github.com/muend/geoai-skills) | Checking geospatial methods | 18 skills, including remote sensing, terrain hydrology and spatial statistics. They test whether a result supports a claim. MIT licence. | A small project. By its own report, only 18 of 92 test cases met every criterion. |
+| [AI-Hydro](https://ai-hydro.github.io/AI-Hydro/) | Hydrological analysis | An MCP server and VS Code extension for catchment delineation, river flow, terrain and rainfall-runoff modelling. Apache 2.0 licence. | In beta. Its home page examples all use US data. |
+
+The Claude plugin directory also lists smaller plugins that may help. Research Desk checks references and compares papers. Three Pass Research covers reading papers and systematic reviews. oryxflow keeps a record of how each data analysis result was made. Climate Insights Directory searches climate and energy reports from charities, think tanks and research centres.
+
+## How they compare with Claude Science
+
+Claude Science combines literature checks, analysis code and a record of how each result was made in one package from Anthropic. The open projects let you read and adapt their instructions, and some cover geospatial work or hydrology that Claude Science does not. No independent test comparing them was found.
+
+**The gap for UK water research** is data access. A skill or MCP server for sources such as the National River Flow Archive would complement any of these.
+
+## Before you install one
+
+1. Check who publishes it and when it was last updated.
+2. Read each `SKILL.md` file and any scripts. A skill can run code, use the network and change files.
+3. Install only what you need, and try it on public data first.
+4. Check the licence, especially for commercial work.
+5. Test it on a question where you already know the answer.

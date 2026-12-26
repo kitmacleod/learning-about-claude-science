@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: docs
-  render: [index.qmd, user-needs.qmd, east-anglia.qmd, rainfall-datasets.qmd, method.qmd, prompts.qmd]
+  render: [index.qmd, user-needs.qmd, east-anglia.qmd, rainfall-datasets.qmd, related-plugins.qmd, method.qmd, prompts.qmd]
   resources: [checks/doi_check.csv]
 lang: en-GB
 website:
@@ -29,6 +29,8 @@ website:
             href: east-anglia.qmd
           - text: UK gridded precipitation datasets
             href: rainfall-datasets.qmd
+      - text: Related plugins and skills
+        href: related-plugins.qmd
       - section: About the comparison
         contents:
           - text: How the comparison was run

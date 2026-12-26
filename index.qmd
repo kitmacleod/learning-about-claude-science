@@ -34,6 +34,8 @@ Further information, as of 26 December 2026:
 - [What each plugin covers](https://claude.com/docs/claude-science-in-claude/connectors-and-skills)
 - [Use your own computer, server or cluster](https://claude.com/docs/claude-science-in-claude/your-own-compute)
 
+Other plugins offer some of the same abilities, and a few cover geospatial work or hydrology. See [related plugins and skills](related-plugins.qmd).
+
 ## When to use which
 
 Use plain Claude to explore a topic, frame questions or draft. Use Claude Science when someone will rely on the numbers or references, when sources may disagree, or when you need a record of how a result was made.

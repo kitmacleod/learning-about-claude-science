@@ -33,69 +33,106 @@
     ]
   },
   {
-    "objectID": "rainfall-datasets.html",
-    "href": "rainfall-datasets.html",
-    "title": "UK gridded precipitation datasets",
+    "objectID": "related-plugins.html",
+    "href": "related-plugins.html",
+    "title": "Related plugins and skills",
     "section": "",
-    "text": "The two answers recommend much the same datasets. The Claude Science answer also shows how far those products disagree, which is what a modeller needs to know. The plain answer’s last paragraph could mislead: the study it cites compares hourly and daily flows from a model, not hourly and daily rainfall datasets.",
+    "text": "Claude Science is one of several ways to give Claude research skills. The closest open alternative found is Scientific Agent Skills, which is broader and includes geospatial skills. Other plugins focus on literature reviews, geospatial methods or hydrology. No plugin found here is built for UK water data.\nThis page is a starting point, based on what each project said about itself on 26 December 2026. None of these plugins was installed or tested, so a listing here is not a recommendation.",
     "crumbs": [
-      "Examples",
-      "UK gridded precipitation datasets"
+      "Related plugins and skills"
     ]
   },
   {
-    "objectID": "rainfall-datasets.html#how-the-answers-compare",
-    "href": "rainfall-datasets.html#how-the-answers-compare",
-    "title": "UK gridded precipitation datasets",
+    "objectID": "related-plugins.html#summary",
+    "href": "related-plugins.html#summary",
+    "title": "Related plugins and skills",
     "section": "",
-    "text": "The two answers recommend much the same datasets. The Claude Science answer also shows how far those products disagree, which is what a modeller needs to know. The plain answer’s last paragraph could mislead: the study it cites compares hourly and daily flows from a model, not hourly and daily rainfall datasets.",
+    "text": "Claude Science is one of several ways to give Claude research skills. The closest open alternative found is Scientific Agent Skills, which is broader and includes geospatial skills. Other plugins focus on literature reviews, geospatial methods or hydrology. No plugin found here is built for UK water data.\nThis page is a starting point, based on what each project said about itself on 26 December 2026. None of these plugins was installed or tested, so a listing here is not a recommendation.",
     "crumbs": [
-      "Examples",
-      "UK gridded precipitation datasets"
+      "Related plugins and skills"
     ]
   },
   {
-    "objectID": "rainfall-datasets.html#the-two-answers",
-    "href": "rainfall-datasets.html#the-two-answers",
-    "title": "UK gridded precipitation datasets",
+    "objectID": "related-plugins.html#plugins-skills-and-mcp-servers",
+    "href": "related-plugins.html#plugins-skills-and-mcp-servers",
+    "title": "Related plugins and skills",
+    "section": "Plugins, skills and MCP servers",
+    "text": "Plugins, skills and MCP servers\n\nA skill is a folder of written instructions, sometimes with scripts, that Claude loads when a task calls for it.\nAn MCP server connects Claude to an outside tool or data source, such as a river flow database.\nA plugin is a package that can hold several skills, MCP servers, commands and agents.\n\nMany skills follow an open standard called Agent Skills, so they can also work with other AI tools.",
+    "crumbs": [
+      "Related plugins and skills"
+    ]
+  },
+  {
+    "objectID": "related-plugins.html#where-to-find-them",
+    "href": "related-plugins.html#where-to-find-them",
+    "title": "Related plugins and skills",
+    "section": "Where to find them",
+    "text": "Where to find them\n\n\n\nPlace\nWhat it is\nWhat to know\n\n\n\n\nskills.sh\nA large public directory made by Vercel. It lists skills from many publishers, including Anthropic.\nIt has a banner about malicious skills that were listed there, and a section for security audits.\n\n\nAnthropic’s skills repository\nAnthropic’s own example skills, including Word, PDF, PowerPoint and Excel.\nAnthropic says they are for demonstration and education, and should be tested before critical use.\n\n\nClaude plugin directory\nPlugins from Anthropic and others that can be added to Claude.\nBeing listed is not a guarantee. Check who publishes each plugin.\n\n\nAnthropic’s plugin repository\nAnthropic’s own plugins for Claude Code.\nAnthropic warns people to trust a plugin before they install it.",
+    "crumbs": [
+      "Related plugins and skills"
+    ]
+  },
+  {
+    "objectID": "related-plugins.html#plugins-with-similar-abilities",
+    "href": "related-plugins.html#plugins-with-similar-abilities",
+    "title": "Related plugins and skills",
+    "section": "Plugins with similar abilities",
+    "text": "Plugins with similar abilities\n\n\n\nName\nClosest to Claude Science for\nWhat it offers\nLimits to know\n\n\n\n\nScientific Agent Skills (K-Dense)\nBroad research work\nMore than 170 skills, including literature search, data analysis, figures, geospatial science and remote sensing. MIT licence.\nSkills can run code and change files. The project advises installing only what you need.\n\n\nAcademic Research Skills\nLiterature reviews and papers\nResearch, writing, simulated peer review, citation checks and screening for systematic reviews.\nThe licence (CC BY-NC 4.0) does not allow commercial use. Its review panel is not calibrated.\n\n\nCo-Researcher\nLiterature reviews\n15 skills, including systematic review, peer review and quantitative analysis, with searches of OpenAlex, arXiv and Europe PMC. MIT licence.\nA smaller project.\n\n\nGeoAI Skills\nChecking geospatial methods\n18 skills, including remote sensing, terrain hydrology and spatial statistics. They test whether a result supports a claim. MIT licence.\nA small project. By its own report, only 18 of 92 test cases met every criterion.\n\n\nAI-Hydro\nHydrological analysis\nAn MCP server and VS Code extension for catchment delineation, river flow, terrain and rainfall-runoff modelling. Apache 2.0 licence.\nIn beta. Its home page examples all use US data.\n\n\n\nThe Claude plugin directory also lists smaller plugins that may help. Research Desk checks references and compares papers. Three Pass Research covers reading papers and systematic reviews. oryxflow keeps a record of how each data analysis result was made. Climate Insights Directory searches climate and energy reports from charities, think tanks and research centres.",
+    "crumbs": [
+      "Related plugins and skills"
+    ]
+  },
+  {
+    "objectID": "related-plugins.html#how-they-compare-with-claude-science",
+    "href": "related-plugins.html#how-they-compare-with-claude-science",
+    "title": "Related plugins and skills",
+    "section": "How they compare with Claude Science",
+    "text": "How they compare with Claude Science\nClaude Science combines literature checks, analysis code and a record of how each result was made in one package from Anthropic. The open projects let you read and adapt their instructions, and some cover geospatial work or hydrology that Claude Science does not. No independent test comparing them was found.\nThe gap for UK water research is data access. A skill or MCP server for sources such as the National River Flow Archive would complement any of these.",
+    "crumbs": [
+      "Related plugins and skills"
+    ]
+  },
+  {
+    "objectID": "related-plugins.html#before-you-install-one",
+    "href": "related-plugins.html#before-you-install-one",
+    "title": "Related plugins and skills",
+    "section": "Before you install one",
+    "text": "Before you install one\n\nCheck who publishes it and when it was last updated.\nRead each SKILL.md file and any scripts. A skill can run code, use the network and change files.\nInstall only what you need, and try it on public data first.\nCheck the licence, especially for commercial work.\nTest it on a question where you already know the answer.",
+    "crumbs": [
+      "Related plugins and skills"
+    ]
+  },
+  {
+    "objectID": "east-anglia.html",
+    "href": "east-anglia.html",
+    "title": "Future climate and water resources of East Anglia",
+    "section": "",
+    "text": "The plain answer listed the 679 Ml/d total beside drivers that add up to 720 and did not notice. It also placed an 800 Ml/d figure beside it without saying that the two may be calculated differently. The Claude Science answer caught the first problem and added projections for rivers and groundwater. Its evidence is still national, not specific to East Anglia.",
+    "crumbs": [
+      "Examples",
+      "Future climate and water resources of East Anglia"
+    ]
+  },
+  {
+    "objectID": "east-anglia.html#how-the-answers-compare",
+    "href": "east-anglia.html#how-the-answers-compare",
+    "title": "Future climate and water resources of East Anglia",
+    "section": "",
+    "text": "The plain answer listed the 679 Ml/d total beside drivers that add up to 720 and did not notice. It also placed an 800 Ml/d figure beside it without saying that the two may be calculated differently. The Claude Science answer caught the first problem and added projections for rivers and groundwater. Its evidence is still national, not specific to East Anglia.",
+    "crumbs": [
+      "Examples",
+      "Future climate and water resources of East Anglia"
+    ]
+  },
+  {
+    "objectID": "east-anglia.html#the-two-answers",
+    "href": "east-anglia.html#the-two-answers",
+    "title": "Future climate and water resources of East Anglia",
     "section": "The two answers",
-    "text": "The two answers\n\nPlain ClaudeClaude Science\n\n\nThere is no single best dataset. The choice depends on time step, length of record and whether extremes matter.\n\n\n\n\n\n\n\n\nPurpose\nSuggested dataset\nWhy\n\n\n\n\nLong-term climate monitoring\nHadUK-Grid\n1 km; daily rainfall from 1891 and monthly from 1836; updated each year\n\n\nComparison with UK climate projections\nHadUK-Grid at 12, 25 or 60 km\nSupplied on matching grids\n\n\nDaily water balance and river flow modelling\nCEH-GEAR or HadUK-Grid\nCEH-GEAR is 1 km, 1890 to 2019, and gives the distance to the nearest gauge\n\n\nSub-daily flood modelling\nCEH-GEAR1hr\n1 km hourly for Great Britain, 1990 to 2016\n\n\nIntense, local storms\nGauge and radar merged product, such as GRaD-GB\nCombines gauge accuracy with radar coverage; access is by request\n\n\n\nSources: Met Office, CEH-GEAR, Lewis et al., 2018, GRaD-GB.\nAn hourly dataset does not guarantee better hourly flows. In a test on 692 catchments, simulated hourly flows matched observations less well than daily flows on average (Kay, 2026).\n\n\nChoose the dataset by purpose, then run a second one to see whether the answer changes. For most catchments the two main daily products differ little, but mean annual rainfall can differ by up to 20% in individual catchments. The hourly products differ more: GRaD-GB averages about 10% more rain than CEH-GEAR1hr, with a range from 25% less to 65% more (Coxon 2026).\n\n\n\nPurpose\nFirst choice\nSecond for comparison\nMain caution\n\n\n\n\nLong-term trends and climate monitoring\nHadUK-Grid, daily or monthly, 1 km (Hollis 2019 (not read in full))\nCEH-GEAR daily to 2019\nThe gauge network changes over time, so early years are less certain\n\n\nComparison with UK climate projections\nHadUK-Grid at 12, 25 or 60 km\nNone needed\nCompare like with like: same grid and baseline\n\n\nDaily water balance, drought and low flows\nHadUK-Grid if recent years matter; otherwise CEH-GEAR\nThe other of the two\nUp to 20% difference in some catchments\n\n\nHourly flood modelling, 1990 to 2016\nCEH-GEAR1hr, 1 km, Great Britain (Lewis 2018 (not read in full))\nGRaD-GB where the records overlap (2006 to 2016)\nHourly pattern depends on a sparser gauge network\n\n\nHourly storms, 2006 to 2023\nGRaD-GB, gauge and radar combined (Qiu 2026 (not read in full))\nCEH-GEAR1hr to 2016\nAbout 3.5% of hourly catchment values are missing; the authors say access is by request\n\n\nPlaces or periods without good gauge data\nERA5, with CFSR and MERRA-2\nMore than one reanalysis\nNot a substitute for local observations in Britain\n\n\n\nRadar and gauge blending does not make one hourly product better for every use. GRaD-GB records more wet hours, but CEH-GEAR1hr has the higher average intensity in wet hours (Coxon 2026).\nGlobal reanalysis is a weak choice for British floods. In five northern English basins, with one event each, four reanalysis products all showed fewer flooded buildings than CEH-GEAR1hr. Three were 14 to 18% lower and JRA-55 was about 40% lower (McClean 2023).\nHourly models still need testing against hourly flows. Across 692 catchments, one national model driven by CEH-GEAR1hr simulated hourly flows less well than daily flows on average, and underestimated peaks by about 10% (Kay 2026). That compares two time steps of output. It does not show that daily rainfall data are better.\nWhat remains open: no independent study was found that ranks all of these products against gauges they had not used. The first choices are a judgement from record length, time step and reported differences.\nCoverage: The papers without a mark were read as an automatic summary of their full text, so check exact numbers before reuse. The rainfall data themselves were not downloaded or compared.",
+    "text": "The two answers\n\nPlain ClaudeClaude Science\n\n\nEast Anglia should plan for hotter, drier summers, wetter winters and a large gap between water supply and demand. The Met Office’s UK projections point to warmer conditions, less summer rain on average and more winter rain (UKCP18 headline findings). This search did not find a regional rainfall figure that could be verified, so none is given.\nThe planning figures are clearer. The National Framework 2025 puts the additional public water supply need in the Water Resources East area at 679 million litres a day (Ml/d) between 2030 and 2055. It lists 415 for environmental improvement, 165 for population change, 114 for drought resilience and 26 for climate change (Environment Agency, 2025). Other users need 564 Ml/d, of which 47% is agriculture. An earlier Water Resources East presentation gave a deficit of 800 Ml/d by 2050 (WRE, 2024).\nAnglian Water says more than a third of its supplies will be lost by 2050 and expects 911,000 more people in its region (Anglian Water).\nImplication: the biggest driver in the public supply figures is leaving more water in the environment, not the direct effect of climate change. Agriculture is especially exposed because it depends on summer irrigation.\n\n\nLow river flows are projected to fall substantially, while groundwater is less certain. This matters in East Anglia, where the Chalk is an important source of water. The strongest national study used 200 catchments, four river flow models and 12 versions of the UKCP18 regional climate projections (Parry 2024).\nBy 2020 to 2049, 84 to 98% of catchments, depending on the model, show low flows at least 10% lower than in 1989 to 2018. By 2050 to 2079, two of the four models project falls of at least 30% in most catchments, and the other two project falls of more than 40%. The largest increases in river drought are in southern and eastern England. One of the examples named, gauge 33029, is in the Great Ouse basin.\nGroundwater does not follow the same path. In the later period, low groundwater levels fall at 43 of 51 boreholes, but only 11 fall by more than 10%, and eight rise. Some of those rises are in the Chalk of southern England. The study used only one groundwater model, so its uncertainty is understated.\nThese results are national. The part of the paper that was read gave no separate Anglian figure, and all runs use one high-emissions scenario (RCP8.5), which the authors call somewhat pessimistic.\nPlanning figures point to a large gap. The National Framework 2025 states an additional public water supply need of 679 million litres a day (Ml/d) for Water Resources East between 2030 and 2055 (Environment Agency 2025). The four drivers it lists add up to 720, not 679: 415 for environmental improvement, 165 for population, 114 for drought resilience and 26 for climate change. The page gives no regional explanation for the 41 Ml/d difference, so percentage shares should not be calculated from the total.\nWhat remains open: no regional rainfall or temperature change could be confirmed. The Met Office report for Cambridge has the values, but its table could not be read reliably.\nImplication: use Parry’s range of models as a stress test, not a forecast. Extract the eFLaG projections for East Anglian catchments and boreholes before making a local claim. The climate change line of 26 Ml/d covers public supply only and is not a measure of the total climate risk to rivers or farming.\nCoverage: Parry 2024 was read as an automatic summary covering about the first 70% of the page, so check exact numbers before reuse. The eFLaG data were not analysed.",
     "crumbs": [
       "Examples",
-      "UK gridded precipitation datasets"
-    ]
-  },
-  {
-    "objectID": "user-needs.html",
-    "href": "user-needs.html",
-    "title": "User needs for digital tools",
-    "section": "",
-    "text": "Both answers rely on Hewitt and Macleod’s Scottish study. The plain answer cites several abstracts as if they had been read in full. The Claude Science answer marks them, and adds the UK study by Rose and colleagues. The plain answer’s contrast between growers and water managers is useful, and the Claude Science answer leaves it out.",
-    "crumbs": [
-      "Examples",
-      "User needs for digital tools"
-    ]
-  },
-  {
-    "objectID": "user-needs.html#how-the-answers-compare",
-    "href": "user-needs.html#how-the-answers-compare",
-    "title": "User needs for digital tools",
-    "section": "",
-    "text": "Both answers rely on Hewitt and Macleod’s Scottish study. The plain answer cites several abstracts as if they had been read in full. The Claude Science answer marks them, and adds the UK study by Rose and colleagues. The plain answer’s contrast between growers and water managers is useful, and the Claude Science answer leaves it out.",
-    "crumbs": [
-      "Examples",
-      "User needs for digital tools"
-    ]
-  },
-  {
-    "objectID": "user-needs.html#the-two-answers",
-    "href": "user-needs.html#the-two-answers",
-    "title": "User needs for digital tools",
-    "section": "The two answers",
-    "text": "The two answers\n\nPlain ClaudeClaude Science\n\n\nUsers of environmental tools ask first for usefulness, clarity and trust, and only then for features. In Scottish work on land and water management, 13 stakeholders were interviewed and six people attended a workshop. They wanted tools that were free, map-based, usable on touch devices, easy to update, honest about uncertainty, clear about scale and limits, and that supported decisions without automating them (Hewitt and Macleod, 2017).\nNeeds differ by user. In a study of agricultural climate and water information systems, growers preferred weather and irrigation information and relied on advisers and their own observations, while water and ecosystem managers were more likely to use long-range climate information (eScholarship record). A review of 61 case studies in sub-Saharan Africa found that users mainly wanted information for the next hours to seasons (Nkiaka et al., 2019).\nUptake depends on more than design. One review grouped 22 factors affecting farmers’ use of climate information into social, programme and institutional themes (Climate Services, 2022). A European review of 48 land-use tools recommended co-development and digital literacy (Poggi et al., 2025).\nImplication: choose one user group and one decision, test with them early, show uncertainty and limits, and plan for upkeep.\n\n\nLow uptake, not a shortage of tools, is the main problem. A UK study combining interviews and surveys found many decision support tools for farmers and advisers but low use of them. It named fifteen factors behind uptake, including usability, cost-effectiveness, performance, relevance to the user and fit with compliance demands (Rose 2016 (not read in full)).\nLand and water managers ask for clarity and trust as well as function. In Scotland, 13 stakeholders were interviewed and six people, four practitioners and two researchers, attended a workshop. The principles they set out included regular updating, a clear purpose, openness about uncertainty and limits, a stated map scale, and support for decisions without automating them. They disagreed about including cost-benefit estimates (Hewitt 2017). This is a small sample from one country, so it is a source of design principles, not a measure of how common each need is.\nTime horizon separates user groups. In sub-Saharan Africa, 61 case studies showed that users mainly wanted information for the next hours to seasons (Nkiaka 2019 (not read in full)). That may not transfer to UK water planning, which works over decades.\nEvidence on what users do with a service is thinner than evidence on what they say they need. A review of 88 articles on drought-related climate services found that half of the users were farmers, whose responses were mainly changes to crops and crop calendars (Muller 2024 (not read in full)).\nWhat remains open: these sources say little about UK policy makers or commercial users of water data. That gap needs direct user research, not more reading of farm studies.\nImplication: start from one decision and its time horizon, check compliance and cost early, show uncertainty and limits, fund upkeep, and measure use after launch.\nCoverage: The papers without a mark were read as an automatic summary of their full text, so check exact numbers before reuse. The full text of Rose 2016 could not be opened at two repositories. OpenAlex and Consensus were not searched.",
-    "crumbs": [
-      "Examples",
-      "User needs for digital tools"
+      "Future climate and water resources of East Anglia"
     ]
   },
   {
@@ -133,7 +170,7 @@
     "href": "index.html#about-claude-science",
     "title": "Learning about Claude Science",
     "section": "About Claude Science",
-    "text": "About Claude Science\nClaude Science is a set of plugins that add research tools to Claude. The main plugin suits any field: it runs code on your data, finds and checks papers, makes figures and reads long PDFs. You can also see the code behind a result. Separate life sciences plugins cover biology, chemistry and clinical research. None of the plugins is specific to water, land use or climate. Claude Science is in beta and needs a paid Claude plan. Like Claude, it can make mistakes.\nFurther information, as of 26 December 2026:\n\nOverview and who can use it\nGet started\nWhat each plugin covers\nUse your own computer, server or cluster",
+    "text": "About Claude Science\nClaude Science is a set of plugins that add research tools to Claude. The main plugin suits any field: it runs code on your data, finds and checks papers, makes figures and reads long PDFs. You can also see the code behind a result. Separate life sciences plugins cover biology, chemistry and clinical research. None of the plugins is specific to water, land use or climate. Claude Science is in beta and needs a paid Claude plan. Like Claude, it can make mistakes.\nFurther information, as of 26 December 2026:\n\nOverview and who can use it\nGet started\nWhat each plugin covers\nUse your own computer, server or cluster\n\nOther plugins offer some of the same abilities, and a few cover geospatial work or hydrology. See related plugins and skills.",
     "crumbs": [
       "Home"
     ]
@@ -149,36 +186,69 @@
     ]
   },
   {
-    "objectID": "east-anglia.html",
-    "href": "east-anglia.html",
-    "title": "Future climate and water resources of East Anglia",
+    "objectID": "user-needs.html",
+    "href": "user-needs.html",
+    "title": "User needs for digital tools",
     "section": "",
-    "text": "The plain answer listed the 679 Ml/d total beside drivers that add up to 720 and did not notice. It also placed an 800 Ml/d figure beside it without saying that the two may be calculated differently. The Claude Science answer caught the first problem and added projections for rivers and groundwater. Its evidence is still national, not specific to East Anglia.",
+    "text": "Both answers rely on Hewitt and Macleod’s Scottish study. The plain answer cites several abstracts as if they had been read in full. The Claude Science answer marks them, and adds the UK study by Rose and colleagues. The plain answer’s contrast between growers and water managers is useful, and the Claude Science answer leaves it out.",
     "crumbs": [
       "Examples",
-      "Future climate and water resources of East Anglia"
+      "User needs for digital tools"
     ]
   },
   {
-    "objectID": "east-anglia.html#how-the-answers-compare",
-    "href": "east-anglia.html#how-the-answers-compare",
-    "title": "Future climate and water resources of East Anglia",
+    "objectID": "user-needs.html#how-the-answers-compare",
+    "href": "user-needs.html#how-the-answers-compare",
+    "title": "User needs for digital tools",
     "section": "",
-    "text": "The plain answer listed the 679 Ml/d total beside drivers that add up to 720 and did not notice. It also placed an 800 Ml/d figure beside it without saying that the two may be calculated differently. The Claude Science answer caught the first problem and added projections for rivers and groundwater. Its evidence is still national, not specific to East Anglia.",
+    "text": "Both answers rely on Hewitt and Macleod’s Scottish study. The plain answer cites several abstracts as if they had been read in full. The Claude Science answer marks them, and adds the UK study by Rose and colleagues. The plain answer’s contrast between growers and water managers is useful, and the Claude Science answer leaves it out.",
     "crumbs": [
       "Examples",
-      "Future climate and water resources of East Anglia"
+      "User needs for digital tools"
     ]
   },
   {
-    "objectID": "east-anglia.html#the-two-answers",
-    "href": "east-anglia.html#the-two-answers",
-    "title": "Future climate and water resources of East Anglia",
+    "objectID": "user-needs.html#the-two-answers",
+    "href": "user-needs.html#the-two-answers",
+    "title": "User needs for digital tools",
     "section": "The two answers",
-    "text": "The two answers\n\nPlain ClaudeClaude Science\n\n\nEast Anglia should plan for hotter, drier summers, wetter winters and a large gap between water supply and demand. The Met Office’s UK projections point to warmer conditions, less summer rain on average and more winter rain (UKCP18 headline findings). This search did not find a regional rainfall figure that could be verified, so none is given.\nThe planning figures are clearer. The National Framework 2025 puts the additional public water supply need in the Water Resources East area at 679 million litres a day (Ml/d) between 2030 and 2055. It lists 415 for environmental improvement, 165 for population change, 114 for drought resilience and 26 for climate change (Environment Agency, 2025). Other users need 564 Ml/d, of which 47% is agriculture. An earlier Water Resources East presentation gave a deficit of 800 Ml/d by 2050 (WRE, 2024).\nAnglian Water says more than a third of its supplies will be lost by 2050 and expects 911,000 more people in its region (Anglian Water).\nImplication: the biggest driver in the public supply figures is leaving more water in the environment, not the direct effect of climate change. Agriculture is especially exposed because it depends on summer irrigation.\n\n\nLow river flows are projected to fall substantially, while groundwater is less certain. This matters in East Anglia, where the Chalk is an important source of water. The strongest national study used 200 catchments, four river flow models and 12 versions of the UKCP18 regional climate projections (Parry 2024).\nBy 2020 to 2049, 84 to 98% of catchments, depending on the model, show low flows at least 10% lower than in 1989 to 2018. By 2050 to 2079, two of the four models project falls of at least 30% in most catchments, and the other two project falls of more than 40%. The largest increases in river drought are in southern and eastern England. One of the examples named, gauge 33029, is in the Great Ouse basin.\nGroundwater does not follow the same path. In the later period, low groundwater levels fall at 43 of 51 boreholes, but only 11 fall by more than 10%, and eight rise. Some of those rises are in the Chalk of southern England. The study used only one groundwater model, so its uncertainty is understated.\nThese results are national. The part of the paper that was read gave no separate Anglian figure, and all runs use one high-emissions scenario (RCP8.5), which the authors call somewhat pessimistic.\nPlanning figures point to a large gap. The National Framework 2025 states an additional public water supply need of 679 million litres a day (Ml/d) for Water Resources East between 2030 and 2055 (Environment Agency 2025). The four drivers it lists add up to 720, not 679: 415 for environmental improvement, 165 for population, 114 for drought resilience and 26 for climate change. The page gives no regional explanation for the 41 Ml/d difference, so percentage shares should not be calculated from the total.\nWhat remains open: no regional rainfall or temperature change could be confirmed. The Met Office report for Cambridge has the values, but its table could not be read reliably.\nImplication: use Parry’s range of models as a stress test, not a forecast. Extract the eFLaG projections for East Anglian catchments and boreholes before making a local claim. The climate change line of 26 Ml/d covers public supply only and is not a measure of the total climate risk to rivers or farming.\nCoverage: Parry 2024 was read as an automatic summary covering about the first 70% of the page, so check exact numbers before reuse. The eFLaG data were not analysed.",
+    "text": "The two answers\n\nPlain ClaudeClaude Science\n\n\nUsers of environmental tools ask first for usefulness, clarity and trust, and only then for features. In Scottish work on land and water management, 13 stakeholders were interviewed and six people attended a workshop. They wanted tools that were free, map-based, usable on touch devices, easy to update, honest about uncertainty, clear about scale and limits, and that supported decisions without automating them (Hewitt and Macleod, 2017).\nNeeds differ by user. In a study of agricultural climate and water information systems, growers preferred weather and irrigation information and relied on advisers and their own observations, while water and ecosystem managers were more likely to use long-range climate information (eScholarship record). A review of 61 case studies in sub-Saharan Africa found that users mainly wanted information for the next hours to seasons (Nkiaka et al., 2019).\nUptake depends on more than design. One review grouped 22 factors affecting farmers’ use of climate information into social, programme and institutional themes (Climate Services, 2022). A European review of 48 land-use tools recommended co-development and digital literacy (Poggi et al., 2025).\nImplication: choose one user group and one decision, test with them early, show uncertainty and limits, and plan for upkeep.\n\n\nLow uptake, not a shortage of tools, is the main problem. A UK study combining interviews and surveys found many decision support tools for farmers and advisers but low use of them. It named fifteen factors behind uptake, including usability, cost-effectiveness, performance, relevance to the user and fit with compliance demands (Rose 2016 (not read in full)).\nLand and water managers ask for clarity and trust as well as function. In Scotland, 13 stakeholders were interviewed and six people, four practitioners and two researchers, attended a workshop. The principles they set out included regular updating, a clear purpose, openness about uncertainty and limits, a stated map scale, and support for decisions without automating them. They disagreed about including cost-benefit estimates (Hewitt 2017). This is a small sample from one country, so it is a source of design principles, not a measure of how common each need is.\nTime horizon separates user groups. In sub-Saharan Africa, 61 case studies showed that users mainly wanted information for the next hours to seasons (Nkiaka 2019 (not read in full)). That may not transfer to UK water planning, which works over decades.\nEvidence on what users do with a service is thinner than evidence on what they say they need. A review of 88 articles on drought-related climate services found that half of the users were farmers, whose responses were mainly changes to crops and crop calendars (Muller 2024 (not read in full)).\nWhat remains open: these sources say little about UK policy makers or commercial users of water data. That gap needs direct user research, not more reading of farm studies.\nImplication: start from one decision and its time horizon, check compliance and cost early, show uncertainty and limits, fund upkeep, and measure use after launch.\nCoverage: The papers without a mark were read as an automatic summary of their full text, so check exact numbers before reuse. The full text of Rose 2016 could not be opened at two repositories. OpenAlex and Consensus were not searched.",
     "crumbs": [
       "Examples",
-      "Future climate and water resources of East Anglia"
+      "User needs for digital tools"
+    ]
+  },
+  {
+    "objectID": "rainfall-datasets.html",
+    "href": "rainfall-datasets.html",
+    "title": "UK gridded precipitation datasets",
+    "section": "",
+    "text": "The two answers recommend much the same datasets. The Claude Science answer also shows how far those products disagree, which is what a modeller needs to know. The plain answer’s last paragraph could mislead: the study it cites compares hourly and daily flows from a model, not hourly and daily rainfall datasets.",
+    "crumbs": [
+      "Examples",
+      "UK gridded precipitation datasets"
+    ]
+  },
+  {
+    "objectID": "rainfall-datasets.html#how-the-answers-compare",
+    "href": "rainfall-datasets.html#how-the-answers-compare",
+    "title": "UK gridded precipitation datasets",
+    "section": "",
+    "text": "The two answers recommend much the same datasets. The Claude Science answer also shows how far those products disagree, which is what a modeller needs to know. The plain answer’s last paragraph could mislead: the study it cites compares hourly and daily flows from a model, not hourly and daily rainfall datasets.",
+    "crumbs": [
+      "Examples",
+      "UK gridded precipitation datasets"
+    ]
+  },
+  {
+    "objectID": "rainfall-datasets.html#the-two-answers",
+    "href": "rainfall-datasets.html#the-two-answers",
+    "title": "UK gridded precipitation datasets",
+    "section": "The two answers",
+    "text": "The two answers\n\nPlain ClaudeClaude Science\n\n\nThere is no single best dataset. The choice depends on time step, length of record and whether extremes matter.\n\n\n\n\n\n\n\n\nPurpose\nSuggested dataset\nWhy\n\n\n\n\nLong-term climate monitoring\nHadUK-Grid\n1 km; daily rainfall from 1891 and monthly from 1836; updated each year\n\n\nComparison with UK climate projections\nHadUK-Grid at 12, 25 or 60 km\nSupplied on matching grids\n\n\nDaily water balance and river flow modelling\nCEH-GEAR or HadUK-Grid\nCEH-GEAR is 1 km, 1890 to 2019, and gives the distance to the nearest gauge\n\n\nSub-daily flood modelling\nCEH-GEAR1hr\n1 km hourly for Great Britain, 1990 to 2016\n\n\nIntense, local storms\nGauge and radar merged product, such as GRaD-GB\nCombines gauge accuracy with radar coverage; access is by request\n\n\n\nSources: Met Office, CEH-GEAR, Lewis et al., 2018, GRaD-GB.\nAn hourly dataset does not guarantee better hourly flows. In a test on 692 catchments, simulated hourly flows matched observations less well than daily flows on average (Kay, 2026).\n\n\nChoose the dataset by purpose, then run a second one to see whether the answer changes. For most catchments the two main daily products differ little, but mean annual rainfall can differ by up to 20% in individual catchments. The hourly products differ more: GRaD-GB averages about 10% more rain than CEH-GEAR1hr, with a range from 25% less to 65% more (Coxon 2026).\n\n\n\nPurpose\nFirst choice\nSecond for comparison\nMain caution\n\n\n\n\nLong-term trends and climate monitoring\nHadUK-Grid, daily or monthly, 1 km (Hollis 2019 (not read in full))\nCEH-GEAR daily to 2019\nThe gauge network changes over time, so early years are less certain\n\n\nComparison with UK climate projections\nHadUK-Grid at 12, 25 or 60 km\nNone needed\nCompare like with like: same grid and baseline\n\n\nDaily water balance, drought and low flows\nHadUK-Grid if recent years matter; otherwise CEH-GEAR\nThe other of the two\nUp to 20% difference in some catchments\n\n\nHourly flood modelling, 1990 to 2016\nCEH-GEAR1hr, 1 km, Great Britain (Lewis 2018 (not read in full))\nGRaD-GB where the records overlap (2006 to 2016)\nHourly pattern depends on a sparser gauge network\n\n\nHourly storms, 2006 to 2023\nGRaD-GB, gauge and radar combined (Qiu 2026 (not read in full))\nCEH-GEAR1hr to 2016\nAbout 3.5% of hourly catchment values are missing; the authors say access is by request\n\n\nPlaces or periods without good gauge data\nERA5, with CFSR and MERRA-2\nMore than one reanalysis\nNot a substitute for local observations in Britain\n\n\n\nRadar and gauge blending does not make one hourly product better for every use. GRaD-GB records more wet hours, but CEH-GEAR1hr has the higher average intensity in wet hours (Coxon 2026).\nGlobal reanalysis is a weak choice for British floods. In five northern English basins, with one event each, four reanalysis products all showed fewer flooded buildings than CEH-GEAR1hr. Three were 14 to 18% lower and JRA-55 was about 40% lower (McClean 2023).\nHourly models still need testing against hourly flows. Across 692 catchments, one national model driven by CEH-GEAR1hr simulated hourly flows less well than daily flows on average, and underestimated peaks by about 10% (Kay 2026). That compares two time steps of output. It does not show that daily rainfall data are better.\nWhat remains open: no independent study was found that ranks all of these products against gauges they had not used. The first choices are a judgement from record length, time step and reported differences.\nCoverage: The papers without a mark were read as an automatic summary of their full text, so check exact numbers before reuse. The rainfall data themselves were not downloaded or compared.",
+    "crumbs": [
+      "Examples",
+      "UK gridded precipitation datasets"
     ]
   },
   {
