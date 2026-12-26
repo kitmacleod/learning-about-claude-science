@@ -1,0 +1,20 @@
+Choose the dataset by purpose, then run a second one to see whether the answer changes. For most catchments the two main daily products differ little, but mean annual rainfall can differ by up to 20% in individual catchments. The hourly products differ more: GRaD-GB averages about 10% more rain than CEH-GEAR1hr, with a range from 25% less to 65% more ([Coxon 2026](https://doi.org/10.5194/essd-18-4345-2026)).
+
+| Purpose | First choice | Second for comparison | Main caution |
+|---|---|---|---|
+| Long-term trends and climate monitoring | HadUK-Grid, daily or monthly, 1 km ([Hollis 2019](https://doi.org/10.1002/gdj3.78) (not read in full)) | CEH-GEAR daily to 2019 | The gauge network changes over time, so early years are less certain |
+| Comparison with UK climate projections | HadUK-Grid at 12, 25 or 60 km | None needed | Compare like with like: same grid and baseline |
+| Daily water balance, drought and low flows | HadUK-Grid if recent years matter; otherwise CEH-GEAR | The other of the two | Up to 20% difference in some catchments |
+| Hourly flood modelling, 1990 to 2016 | CEH-GEAR1hr, 1 km, Great Britain ([Lewis 2018](https://doi.org/10.1016/j.jhydrol.2018.07.034) (not read in full)) | GRaD-GB where the records overlap (2006 to 2016) | Hourly pattern depends on a sparser gauge network |
+| Hourly storms, 2006 to 2023 | GRaD-GB, gauge and radar combined ([Qiu 2026](https://doi.org/10.1016/j.jhydrol.2026.134954) (not read in full)) | CEH-GEAR1hr to 2016 | About 3.5% of hourly catchment values are missing; the authors say access is by request |
+| Places or periods without good gauge data | ERA5, with CFSR and MERRA-2 | More than one reanalysis | Not a substitute for local observations in Britain |
+
+Radar and gauge blending does not make one hourly product better for every use. GRaD-GB records more wet hours, but CEH-GEAR1hr has the higher average intensity in wet hours ([Coxon 2026](https://doi.org/10.5194/essd-18-4345-2026)).
+
+Global reanalysis is a weak choice for British floods. In five northern English basins, with one event each, four reanalysis products all showed fewer flooded buildings than CEH-GEAR1hr. Three were 14 to 18% lower and JRA-55 was about 40% lower ([McClean 2023](https://doi.org/10.5194/hess-27-331-2023)).
+
+Hourly models still need testing against hourly flows. Across 692 catchments, one national model driven by CEH-GEAR1hr simulated hourly flows less well than daily flows on average, and underestimated peaks by about 10% ([Kay 2026](https://doi.org/10.1002/hyp.70523)). That compares two time steps of output. It does not show that daily rainfall data are better.
+
+**What remains open:** no independent study was found that ranks all of these products against gauges they had not used. The first choices are a judgement from record length, time step and reported differences.
+
+*Coverage: The papers without a mark were read as an automatic summary of their full text, so check exact numbers before reuse. The rainfall data themselves were not downloaded or compared.*

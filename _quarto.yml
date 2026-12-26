@@ -1,0 +1,12 @@
+project:
+  type: default
+  output-dir: _output
+  render: [index.qmd]
+lang: en-GB
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    embed-resources: true
+    theme: default

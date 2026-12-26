@@ -1,0 +1,83 @@
+---
+title: "Claude and Claude Science compared on three water and climate tasks"
+date: 2026-12-26
+license: "CC BY 4.0"
+---
+
+## What the comparison found
+
+**Claude Science gave the more dependable answer on all three tasks, but the gain came from its method, not from a cleverer model.** It found stronger UK evidence, marked papers it had not read in full, and stated limits more clearly. Plain Claude was shorter and good enough for a first look.
+
+| Task | Better answer | What made the difference |
+|---|---|---|
+| User needs for digital tools | Claude Science, narrowly | It added the main UK uptake study and identified the gap on policy and commercial users. Plain Claude covered more types of user. |
+| Climate and water in East Anglia | Claude Science, clearly | It added river flow and groundwater projections with model ranges, and showed that published planning figures do not add up. |
+| UK gridded rainfall datasets | Claude Science, clearly | It reported measured differences between products and gave a second dataset for each main use. |
+
+Neither method gave a verified regional rainfall projection for East Anglia, and neither analysed any data.
+
+## How it was run, and its limits
+
+Both sets used Claude Opus 5.6 and ten web lookups. The Claude Science set also ran nine Crossref searches and checked 18 DOIs in code.
+
+**This is an illustration, not a fair trial.** Both sets were produced in one conversation. The plain answers were saved first, so they were not shaped by the plugin's instructions, but the Claude Science answers could build on what the plain searches had found. Claude also judged its own work and knew which answer was which. Some of the advantage may therefore come from going second.
+
+A fair version would use six separate chats and a specialist who scores the answers without labels. The prompts and scoring sheet are in `prompts/prompts.md`.
+
+## Task 1: User needs for digital tools
+
+::: {.panel-tabset}
+
+### Plain Claude
+
+{{< include plain/_task1.qmd >}}
+
+### Claude Science
+
+{{< include science/_task1.qmd >}}
+
+:::
+
+**Comparison.** Both answers rely on Hewitt and Macleod's Scottish study. The plain answer cites several abstracts as if they had been read in full. The Claude Science answer marks them, and adds the UK study by Rose and colleagues. The plain answer's contrast between growers and water managers is useful, and the Claude Science answer leaves it out.
+
+## Task 2: Future climate and water resources of East Anglia
+
+::: {.panel-tabset}
+
+### Plain Claude
+
+{{< include plain/_task2.qmd >}}
+
+### Claude Science
+
+{{< include science/_task2.qmd >}}
+
+:::
+
+**Comparison.** The plain answer listed the 679 Ml/d total beside drivers that add up to 720 and did not notice. It also placed an 800 Ml/d figure beside it without saying that the two may be calculated differently. The Claude Science answer caught the first problem and added projections for rivers and groundwater. Its evidence is still national, not specific to East Anglia.
+
+## Task 3: UK gridded precipitation datasets
+
+::: {.panel-tabset}
+
+### Plain Claude
+
+{{< include plain/_task3.qmd >}}
+
+### Claude Science
+
+{{< include science/_task3.qmd >}}
+
+:::
+
+**Comparison.** The two answers recommend much the same datasets. The Claude Science answer also shows how far those products disagree, which is what a modeller needs to know. The plain answer's last paragraph could mislead: the study it cites compares hourly and daily flows from a model, not hourly and daily rainfall datasets.
+
+## When to use which
+
+Use plain Claude to explore a topic, frame questions or draft. Use Claude Science when someone will rely on the numbers or references, when sources may disagree, or when you need a record of how a result was made.
+
+Neither replaces a specialist. Before using these answers, open the papers behind any number you quote, extract East Anglian values from the eFLaG and UKCP18 data, and test two rainfall products in your own catchments.
+
+## Checks
+
+Eighteen DOIs, covering both sets and some background papers, were looked up. All exist. Crossref listed no retraction for 17 of them. The CEH-GEAR dataset DOI is registered elsewhere, so its status was not checked. A DOI check shows that a paper exists, not that it supports a claim. The list is in `checks/doi_check.csv`.

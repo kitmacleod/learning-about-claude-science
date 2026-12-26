@@ -1,0 +1,13 @@
+Low uptake, not a shortage of tools, is the main problem. A UK study combining interviews and surveys found many decision support tools for farmers and advisers but low use of them. It named fifteen factors behind uptake, including usability, cost-effectiveness, performance, relevance to the user and fit with compliance demands ([Rose 2016](https://doi.org/10.1016/j.agsy.2016.09.009) (not read in full)).
+
+Land and water managers ask for clarity and trust as well as function. In Scotland, 13 stakeholders were interviewed and six people, four practitioners and two researchers, attended a workshop. The principles they set out included regular updating, a clear purpose, openness about uncertainty and limits, a stated map scale, and support for decisions without automating them. They disagreed about including cost-benefit estimates ([Hewitt 2017](https://doi.org/10.3390/environments4040088)). This is a small sample from one country, so it is a source of design principles, not a measure of how common each need is.
+
+Time horizon separates user groups. In sub-Saharan Africa, 61 case studies showed that users mainly wanted information for the next hours to seasons ([Nkiaka 2019](https://doi.org/10.1088/1748-9326/ab4dfe) (not read in full)). That may not transfer to UK water planning, which works over decades.
+
+Evidence on what users do with a service is thinner than evidence on what they say they need. A review of 88 articles on drought-related climate services found that half of the users were farmers, whose responses were mainly changes to crops and crop calendars ([Muller 2024](https://doi.org/10.1016/j.cliser.2024.100493) (not read in full)).
+
+**What remains open:** these sources say little about UK policy makers or commercial users of water data. That gap needs direct user research, not more reading of farm studies.
+
+**Implication:** start from one decision and its time horizon, check compliance and cost early, show uncertainty and limits, fund upkeep, and measure use after launch.
+
+*Coverage: The papers without a mark were read as an automatic summary of their full text, so check exact numbers before reuse. The full text of Rose 2016 could not be opened at two repositories. OpenAlex and Consensus were not searched.*

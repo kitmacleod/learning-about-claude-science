@@ -1,0 +1,7 @@
+Users of environmental tools ask first for usefulness, clarity and trust, and only then for features. In Scottish work on land and water management, 13 stakeholders were interviewed and six people attended a workshop. They wanted tools that were free, map-based, usable on touch devices, easy to update, honest about uncertainty, clear about scale and limits, and that supported decisions without automating them ([Hewitt and Macleod, 2017](https://mdpi.com/2076-3298/4/4/88)).
+
+Needs differ by user. In a study of agricultural climate and water information systems, growers preferred weather and irrigation information and relied on advisers and their own observations, while water and ecosystem managers were more likely to use long-range climate information ([eScholarship record](https://escholarship.org/content/qt0n08g6m3/qt0n08g6m3.pdf)). A review of 61 case studies in sub-Saharan Africa found that users mainly wanted information for the next hours to seasons ([Nkiaka et al., 2019](https://doi.org/10.1088/1748-9326/ab4dfe)).
+
+Uptake depends on more than design. One review grouped 22 factors affecting farmers' use of climate information into social, programme and institutional themes ([Climate Services, 2022](https://ui.adsabs.harvard.edu/abs/2022CliSe..2800336W)). A European review of 48 land-use tools recommended co-development and digital literacy ([Poggi et al., 2025](https://doi.org/10.1080/09654313.2025.2524002)).
+
+**Implication:** choose one user group and one decision, test with them early, show uncertainty and limits, and plan for upkeep.

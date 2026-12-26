@@ -1,0 +1,15 @@
+Low river flows are projected to fall substantially, while groundwater is less certain. This matters in East Anglia, where the Chalk is an important source of water. The strongest national study used 200 catchments, four river flow models and 12 versions of the UKCP18 regional climate projections ([Parry 2024](https://doi.org/10.5194/hess-28-417-2024)).
+
+By 2020 to 2049, 84 to 98% of catchments, depending on the model, show low flows at least 10% lower than in 1989 to 2018. By 2050 to 2079, two of the four models project falls of at least 30% in most catchments, and the other two project falls of more than 40%. The largest increases in river drought are in southern and eastern England. One of the examples named, gauge 33029, is in the Great Ouse basin.
+
+Groundwater does not follow the same path. In the later period, low groundwater levels fall at 43 of 51 boreholes, but only 11 fall by more than 10%, and eight rise. Some of those rises are in the Chalk of southern England. The study used only one groundwater model, so its uncertainty is understated.
+
+These results are national. The part of the paper that was read gave no separate Anglian figure, and all runs use one high-emissions scenario (RCP8.5), which the authors call somewhat pessimistic.
+
+Planning figures point to a large gap. The National Framework 2025 states an additional public water supply need of 679 million litres a day (Ml/d) for Water Resources East between 2030 and 2055 ([Environment Agency 2025](https://www.gov.uk/government/publications/national-framework-for-water-resources-2025-water-for-growth-nature-and-a-resilient-future/3-how-much-additional-water-we-need-national-framework-for-water-resources-2025)). **The four drivers it lists add up to 720, not 679:** 415 for environmental improvement, 165 for population, 114 for drought resilience and 26 for climate change. The page gives no regional explanation for the 41 Ml/d difference, so percentage shares should not be calculated from the total.
+
+**What remains open:** no regional rainfall or temperature change could be confirmed. The Met Office report for Cambridge has the values, but its table could not be read reliably.
+
+**Implication:** use Parry's range of models as a stress test, not a forecast. Extract the eFLaG projections for East Anglian catchments and boreholes before making a local claim. The climate change line of 26 Ml/d covers public supply only and is not a measure of the total climate risk to rivers or farming.
+
+*Coverage: Parry 2024 was read as an automatic summary covering about the first 70% of the page, so check exact numbers before reuse. The eFLaG data were not analysed.*

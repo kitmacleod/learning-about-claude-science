@@ -1,0 +1,13 @@
+There is no single best dataset. The choice depends on time step, length of record and whether extremes matter.
+
+| Purpose | Suggested dataset | Why |
+|---|---|---|
+| Long-term climate monitoring | HadUK-Grid | 1 km; daily rainfall from 1891 and monthly from 1836; updated each year |
+| Comparison with UK climate projections | HadUK-Grid at 12, 25 or 60 km | Supplied on matching grids |
+| Daily water balance and river flow modelling | CEH-GEAR or HadUK-Grid | CEH-GEAR is 1 km, 1890 to 2019, and gives the distance to the nearest gauge |
+| Sub-daily flood modelling | CEH-GEAR1hr | 1 km hourly for Great Britain, 1990 to 2016 |
+| Intense, local storms | Gauge and radar merged product, such as GRaD-GB | Combines gauge accuracy with radar coverage; access is by request |
+
+Sources: [Met Office](https://www.metoffice.gov.uk/climate/uk/data/haduk-grid/datasets), [CEH-GEAR](https://doi.org/10.5285/dbf13dd5-90cd-457a-a986-f2f9dd97e93c), [Lewis et al., 2018](https://nora.nerc.ac.uk/id/eprint/520666/1/N520666JA.pdf), [GRaD-GB](https://eprints.ncl.ac.uk/310508).
+
+An hourly dataset does not guarantee better hourly flows. In a test on 692 catchments, simulated hourly flows matched observations less well than daily flows on average ([Kay, 2026](https://doi.org/10.1002/hyp.70523)).
