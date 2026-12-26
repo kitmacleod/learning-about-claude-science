@@ -1,5 +1,7 @@
 # Learning about Claude Science
 
+Read it online: https://kitmacleod.github.io/learning-about-claude-science/
+
 ## First study: Claude and Claude Science compared on three water and climate tasks
 
 A small, unblinded comparison run on 26 December 2026 with Claude Opus 5.6.
@@ -10,7 +12,7 @@ A small, unblinded comparison run on 26 December 2026 with Claude Opus 5.6.
 - `prompts/`: prompts and a scoring sheet for a fair rerun in separate chats
 - `checks/`: result of the DOI check
 
-To build it, install Quarto and run `quarto render`. The page is written to `_output/index.html`.
+To build it, install Quarto and run `quarto render`. The page is written to `docs/index.html`, which GitHub Pages serves.
 
 The answers are AI-generated and need expert checking before use.
 
