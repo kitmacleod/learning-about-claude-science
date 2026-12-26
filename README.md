@@ -7,6 +7,7 @@ Read it online: https://kitmacleod.github.io/learning-about-claude-science/
 A small, unblinded comparison run on 26 December 2026 with Claude Opus 5.6.
 
 - `index.qmd`: the home page, with a summary, the findings and a short introduction to Claude Science
+- `using-claude-science.qmd`: how to get started and get good results
 - `user-needs.qmd`, `east-anglia.qmd`, `rainfall-datasets.qmd`: one page for each example, with both answers
 - `related-plugins.qmd`: other plugins and skills with similar abilities, and where to find them
 - `method.qmd`: how the comparison was run, its limits and the reference checks

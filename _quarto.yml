@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: docs
-  render: [index.qmd, user-needs.qmd, east-anglia.qmd, rainfall-datasets.qmd, related-plugins.qmd, method.qmd, prompts.qmd]
+  render: [index.qmd, using-claude-science.qmd, user-needs.qmd, east-anglia.qmd, rainfall-datasets.qmd, related-plugins.qmd, method.qmd, prompts.qmd]
   resources: [checks/doi_check.csv]
 lang: en-GB
 website:
@@ -21,6 +21,8 @@ website:
     contents:
       - text: Home
         href: index.qmd
+      - text: Using Claude Science
+        href: using-claude-science.qmd
       - section: Examples
         contents:
           - text: User needs for digital tools

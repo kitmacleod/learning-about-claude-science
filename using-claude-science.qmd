@@ -1,0 +1,77 @@
+---
+title: "Using Claude Science"
+description: "How to get started and get good results"
+---
+
+## Summary
+
+To use Claude Science, turn it on once, then start a request with **"Use Claude Science to..."**. It is most useful when you need checked references, or a record of how a number was made. Give it a real decision to support, ask for a plan, and check the result yourself.
+
+This guidance is current as of 26 December 2026. Claude Science is in beta, so menus and limits may change.
+
+## Turn it on
+
+1. On a computer, go to [claude.ai/science](https://claude.ai/science). You need a paid Claude plan. On a Team or Enterprise plan, an organisation owner has to turn it on first.
+2. Add **Research and analysis**. This suits any field and is the only set you need for water, land and climate work. The Life sciences set is for biology, chemistry and clinical research.
+3. Check the settings it asks for: creating and editing files, web requests listed by plugins, and using the internet while making files.
+4. Start a new chat. After this, it also works in chats on your phone.
+
+## Ask for it
+
+Any of these will work:
+
+- Name it: "Use Claude Science to review the evidence on..."
+- Select **Science** from the **+** menu in the message box.
+- Type `/` in the message box and choose a skill.
+
+**In projects:** in the new version of projects, which is in beta, Claude Science works in projects that are private to you. It does not yet work in shared ones.
+
+## Write a good request
+
+Include these five things:
+
+1. **The decision** the work will support, and who will use it.
+2. **The scope:** place, time period, scenario and baseline.
+3. **The data or sources** to use, with units and any known quality problems.
+4. **The output** you want, such as a one-page summary, a table or a figure.
+5. **The checks:** ask for ranges, limits, and which papers were not read in full.
+
+### Examples to copy
+
+**Literature review**
+
+> Use Claude Science to review the evidence on what stops UK farmers and water managers using drought information. Put UK studies first. Say how strong each finding is and mark any paper you did not read in full. Finish with what this means for designing a tool.
+
+**Data analysis**
+
+> Use Claude Science to test whether low flows have changed in the attached river flow record. Show me your plan before you run anything. State the period, units and missing data, show the uncertainty, and say what a catchment manager could safely conclude.
+
+**Many documents**
+
+> Use Claude Science to code the attached consultation responses against these themes. Read every response, give a supporting quote for each code, and list any response that does not fit.
+
+## Work in steps
+
+1. **Ask for a plan** when the work is long or the method matters. Change it before Claude starts.
+2. **Start small.** Try one catchment, ten documents or one year before you run everything.
+3. **Ask how a number was made.** Claude can show the code, and you can ask for a notebook.
+4. **Run the Reviewer** after an analysis, from the chat's activity panel. It checks the answer against the code and its output. It can miss things and does not check outside sources.
+5. **Check it yourself.** Open the papers behind any number you plan to quote.
+
+## Save time and usage
+
+- Use plain Claude for quick questions, ideas and drafting.
+- Leave auto-review off unless you need it, because it uses up your allowance faster.
+- Keep one chat for each question, and ask for a short summary to carry into the next.
+- For very large datasets, [connect your own computer, server or cluster](https://claude.com/docs/claude-science-in-claude/your-own-compute) so the code runs where the data is.
+
+## Before you upload data
+
+Files you attach are stored with your chat on Anthropic's servers. Remove personal details from interview or survey data, and check that your consent terms, data licence and organisation allow it.
+
+## Further information
+
+- [Get started](https://claude.com/docs/claude-science-in-claude/get-started)
+- [Core concepts](https://claude.com/docs/claude-science-in-claude/core-concepts), including files, plans and the Reviewer
+- [Plugins and skills](https://claude.com/docs/claude-science-in-claude/connectors-and-skills)
+- [Overview and who can use it](https://claude.com/docs/claude-science-in-claude/overview)

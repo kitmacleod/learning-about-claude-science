@@ -27,6 +27,8 @@ Neither method gave a verified regional rainfall projection for East Anglia, and
 
 Claude Science is a set of plugins that add research tools to Claude. The main plugin suits any field: it runs code on your data, finds and checks papers, makes figures and reads long PDFs. You can also see the code behind a result. Separate life sciences plugins cover biology, chemistry and clinical research. None of the plugins is specific to water, land use or climate. Claude Science is in beta and needs a paid Claude plan. Like Claude, it can make mistakes.
 
+**New to it?** See [Using Claude Science](using-claude-science.qmd) for how to turn it on, what to ask and how to check the results.
+
 Further information, as of 26 December 2026:
 
 - [Overview and who can use it](https://claude.com/docs/claude-science-in-claude/overview)
