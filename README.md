@@ -6,13 +6,15 @@ Read it online: https://kitmacleod.github.io/learning-about-claude-science/
 
 A small, unblinded comparison run on 26 December 2026 with Claude Opus 5.6.
 
-- `index.qmd`: the write-up, which includes the answers below
+- `index.qmd`: the home page, with the main findings
+- `user-needs.qmd`, `east-anglia.qmd`, `rainfall-datasets.qmd`: one page for each task, with both answers
+- `method.qmd`: how the comparison was run, its limits and the reference checks
 - `plain/`: answers written with ordinary web search, saved before any plugin instructions were opened (`FROZEN.txt` holds their checksums)
 - `science/`: answers written with the Claude Science literature review method
-- `prompts/`: prompts and a scoring sheet for a fair rerun in separate chats
+- `prompts.qmd`: prompts and a scoring sheet for a fair rerun in separate chats
 - `checks/`: result of the DOI check
 
-To build it, install Quarto and run `quarto render`. The page is written to `docs/index.html`, which GitHub Pages serves.
+To build it, install Quarto and run `quarto render`. The site is written to `docs/`, which GitHub Pages serves. `front-page.html` sends visitors there.
 
 The answers are AI-generated and need expert checking before use.
 

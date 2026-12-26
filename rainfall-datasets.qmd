@@ -1,0 +1,22 @@
+---
+title: "UK gridded precipitation datasets"
+description: "Which rainfall dataset suits which purpose"
+---
+
+## How the answers compare
+
+The two answers recommend much the same datasets. The Claude Science answer also shows how far those products disagree, which is what a modeller needs to know. The plain answer's last paragraph could mislead: the study it cites compares hourly and daily flows from a model, not hourly and daily rainfall datasets.
+
+## The two answers
+
+::: {.panel-tabset}
+
+### Plain Claude
+
+{{< include plain/_task3.qmd >}}
+
+### Claude Science
+
+{{< include science/_task3.qmd >}}
+
+:::

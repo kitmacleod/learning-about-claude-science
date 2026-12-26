@@ -1,0 +1,22 @@
+---
+title: "User needs for digital tools"
+description: "What people need from digital tools for water, land and climate"
+---
+
+## How the answers compare
+
+Both answers rely on Hewitt and Macleod's Scottish study. The plain answer cites several abstracts as if they had been read in full. The Claude Science answer marks them, and adds the UK study by Rose and colleagues. The plain answer's contrast between growers and water managers is useful, and the Claude Science answer leaves it out.
+
+## The two answers
+
+::: {.panel-tabset}
+
+### Plain Claude
+
+{{< include plain/_task1.qmd >}}
+
+### Claude Science
+
+{{< include science/_task1.qmd >}}
+
+:::

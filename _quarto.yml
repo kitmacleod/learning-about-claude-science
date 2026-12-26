@@ -1,12 +1,38 @@
 project:
-  type: default
+  type: website
   output-dir: docs
-  render: [index.qmd]
+  render: [index.qmd, user-needs.qmd, east-anglia.qmd, rainfall-datasets.qmd, method.qmd, prompts.qmd]
+  resources: [checks/doi_check.csv]
 lang: en-GB
+website:
+  title: "Learning about Claude Science"
+  site-url: https://kitmacleod.github.io/learning-about-claude-science/docs/
+  repo-url: https://github.com/kitmacleod/learning-about-claude-science
+  search: true
+  page-navigation: true
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: User needs
+        href: user-needs.qmd
+      - text: East Anglia
+        href: east-anglia.qmd
+      - text: Rainfall datasets
+        href: rainfall-datasets.qmd
+      - text: Method
+        href: method.qmd
+      - text: Prompts
+        href: prompts.qmd
+    tools:
+      - icon: github
+        href: https://github.com/kitmacleod/learning-about-claude-science
+        aria-label: GitHub repository
+  page-footer:
+    left: "Kit Macleod, 2026"
+    right: "Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code: MIT."
 format:
   html:
+    theme: default
     toc: true
     toc-depth: 2
-    number-sections: false
-    embed-resources: true
-    theme: default

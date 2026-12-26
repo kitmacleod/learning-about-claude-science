@@ -1,0 +1,22 @@
+---
+title: "Future climate and water resources of East Anglia"
+description: "Projected river flows, groundwater and water supply needs"
+---
+
+## How the answers compare
+
+The plain answer listed the 679 Ml/d total beside drivers that add up to 720 and did not notice. It also placed an 800 Ml/d figure beside it without saying that the two may be calculated differently. The Claude Science answer caught the first problem and added projections for rivers and groundwater. Its evidence is still national, not specific to East Anglia.
+
+## The two answers
+
+::: {.panel-tabset}
+
+### Plain Claude
+
+{{< include plain/_task2.qmd >}}
+
+### Claude Science
+
+{{< include science/_task2.qmd >}}
+
+:::

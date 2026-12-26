@@ -1,0 +1,16 @@
+---
+title: "How the comparison was run"
+description: "Method, limits and reference checks"
+---
+
+## Method and limits
+
+Both sets used Claude Opus 5.6 and ten web lookups. The Claude Science set also ran nine Crossref searches and checked 18 DOIs in code.
+
+**This is an illustration, not a fair trial.** Both sets were produced in one conversation. The plain answers were saved first, so they were not shaped by the plugin's instructions, but the Claude Science answers could build on what the plain searches had found. Claude also judged its own work and knew which answer was which. Some of the advantage may therefore come from going second.
+
+A fair version would use six separate chats and a specialist who scores the answers without labels. See the [prompts and scoring sheet](prompts.qmd).
+
+## Reference checks
+
+Eighteen DOIs, covering both sets and some background papers, were looked up. All exist. Crossref listed no retraction for 17 of them. The CEH-GEAR dataset DOI is registered elsewhere, so its status was not checked. A DOI check shows that a paper exists, not that it supports a claim. You can [download the list](checks/doi_check.csv).
