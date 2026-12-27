@@ -51,7 +51,7 @@ website:
   page-footer:
     left: "Kit Macleod, 2026"
     center: "Visits are counted with [GoatCounter](https://www.goatcounter.com/help/privacy), without cookies."
-    right: "Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code: MIT."
+    right: "Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code: MIT · [Code on GitHub](https://github.com/kitmacleod/learning-about-claude-science)"
 format:
   html:
     theme: [default, theme.scss]
